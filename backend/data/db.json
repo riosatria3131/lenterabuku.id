@@ -1,0 +1,214 @@
+{
+  "settings": {
+    "max_loan_days": 7,
+    "denda_per_hari": 2000
+  },
+  "categories": [
+    {
+      "id": 1,
+      "nama": "Novel"
+    },
+    {
+      "id": 2,
+      "nama": "Komik"
+    },
+    {
+      "id": 3,
+      "nama": "Pelajaran"
+    },
+    {
+      "id": 4,
+      "nama": "Biografi"
+    },
+    {
+      "id": 5,
+      "nama": "Lainnya"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "nama": "Admin Perpus",
+      "email": "admin@sekolah.sch.id",
+      "password": "$2a$10$/GUFJV3y6M1.d8bYj61cmuIvsydXodjxKHBIx2ktjynxXwHN3aS/S",
+      "role": "admin",
+      "kelas": null,
+      "created_at": "2025-01-10T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nama": "Rio Satria",
+      "email": "rio@siswa.sch.id",
+      "password": "$2a$10$/GUFJV3y6M1.d8bYj61cmuIvsydXodjxKHBIx2ktjynxXwHN3aS/S",
+      "role": "siswa",
+      "kelas": "XI IPA 2",
+      "created_at": "2025-02-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "nama": "Siti Nurhaliza",
+      "email": "siti@siswa.sch.id",
+      "password": "$2a$10$/GUFJV3y6M1.d8bYj61cmuIvsydXodjxKHBIx2ktjynxXwHN3aS/S",
+      "role": "siswa",
+      "kelas": "X IPS 1",
+      "created_at": "2025-02-01T00:00:00.000Z"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "judul": "Laskar Pelangi",
+      "penulis": "Andrea Hirata",
+      "kategori_id": 1,
+      "penerbit": "Bentang Pustaka",
+      "tahun_terbit": 2005,
+      "isbn": "978-979-3062-79-5",
+      "stok": 3,
+      "total_copy": 5,
+      "lokasi_rak": "A-12",
+      "cover_color": "#f4a261"
+    },
+    {
+      "id": 2,
+      "judul": "Bumi",
+      "penulis": "Tere Liye",
+      "kategori_id": 1,
+      "penerbit": "Gramedia",
+      "tahun_terbit": 2014,
+      "isbn": "978-602-03-3417-3",
+      "stok": 2,
+      "total_copy": 4,
+      "lokasi_rak": "A-13",
+      "cover_color": "#264653"
+    },
+    {
+      "id": 3,
+      "judul": "Negeri 5 Menara",
+      "penulis": "Ahmad Fuadi",
+      "kategori_id": 1,
+      "penerbit": "Gramedia",
+      "tahun_terbit": 2009,
+      "isbn": "978-979-1227-30-2",
+      "stok": 2,
+      "total_copy": 6,
+      "lokasi_rak": "A-14",
+      "cover_color": "#e76f51"
+    },
+    {
+      "id": 4,
+      "judul": "Ayat-Ayat Cinta",
+      "penulis": "Habiburrahman El Shirazy",
+      "kategori_id": 1,
+      "penerbit": "Republika",
+      "tahun_terbit": 2004,
+      "isbn": "978-979-3604-02-6",
+      "stok": 3,
+      "total_copy": 5,
+      "lokasi_rak": "A-15",
+      "cover_color": "#2a9d8f"
+    },
+    {
+      "id": 5,
+      "judul": "Ronggeng Dukuh Paruk",
+      "penulis": "Ahmad Tohari",
+      "kategori_id": 1,
+      "penerbit": "Gramedia",
+      "tahun_terbit": 1982,
+      "isbn": "978-979-4331-14-1",
+      "stok": 1,
+      "total_copy": 4,
+      "lokasi_rak": "A-16",
+      "cover_color": "#e9c46a"
+    },
+    {
+      "id": 6,
+      "judul": "Cantik itu Luka",
+      "penulis": "Eka Kurniawan",
+      "kategori_id": 1,
+      "penerbit": "Gramedia",
+      "tahun_terbit": 2002,
+      "isbn": "978-979-1227-72-2",
+      "stok": 4,
+      "total_copy": 5,
+      "lokasi_rak": "A-17",
+      "cover_color": "#8ecae6"
+    },
+    {
+      "id": 7,
+      "judul": "Dilan 1990",
+      "penulis": "Pidi Baiq",
+      "kategori_id": 1,
+      "penerbit": "Pastel Books",
+      "tahun_terbit": 2014,
+      "isbn": "978-602-7870-41-7",
+      "stok": 1,
+      "total_copy": 4,
+      "lokasi_rak": "A-18",
+      "cover_color": "#023047"
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "book_id": 1,
+      "tanggal_pinjam": "2025-05-15",
+      "batas_kembali": "2025-05-28",
+      "tanggal_kembali": null,
+      "status": "Terlambat",
+      "denda": 910000
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "book_id": 2,
+      "tanggal_pinjam": "2025-05-18",
+      "batas_kembali": "2025-05-30",
+      "tanggal_kembali": null,
+      "status": "Terlambat",
+      "denda": 906000
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "book_id": 7,
+      "tanggal_pinjam": "2025-05-10",
+      "batas_kembali": "2025-05-17",
+      "tanggal_kembali": null,
+      "status": "Terlambat",
+      "denda": 932000
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "tipe": "warning",
+      "teks": "Buku \"Laskar Pelangi\" harus dikembalikan dalam 5 hari.",
+      "dibaca": false,
+      "created_at": "2025-05-23T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "tipe": "warning",
+      "teks": "Buku \"Bumi\" harus dikembalikan dalam 8 hari.",
+      "dibaca": false,
+      "created_at": "2025-05-22T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "tipe": "success",
+      "teks": "Selamat! Peminjaman buku berhasil.",
+      "dibaca": true,
+      "created_at": "2025-05-18T08:00:00.000Z"
+    }
+  ],
+  "_seq": {
+    "users": 3,
+    "books": 7,
+    "loans": 3,
+    "notifications": 3
+  }
+}
